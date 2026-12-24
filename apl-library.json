@@ -1,0 +1,20 @@
+{
+  "name": "zerobit",
+  "package": "0bit-0gate",
+  "version": "1.0.0",
+  "title": "مكتبة zerobit للغة APL",
+  "description": "مكتبة zerobit للغة APL. كلمات عربية للغة APL تلف حزمة zerobit.",
+  "entry": "zerobit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "0bit-0gate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zerobit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zerobit"
+}
