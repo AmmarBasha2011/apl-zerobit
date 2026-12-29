@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة zerobit للغة APL
 
 مكتبة zerobit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zerobit`.
